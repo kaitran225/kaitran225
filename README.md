@@ -1,38 +1,10 @@
 <div align="center">
 
-```text
-+======================================================================+
-|                                                                      |
-|   K A I T R A N 2 2 5       //       SOFTWARE DEVELOPER             |
-|                                                                      |
-|      [ imagine ]  --->  [ build ]  --->  [ refine ]  --->  [ ship ] |
-|                                                                      |
-+======================================================================+
-```
-
 **Trần Nguyên Khánh** · Việt Nam · [Portfolio](https://portfolio-nine-eta-12.vercel.app) · [cybriadev.com](https://www.cybriadev.com/)
 
 </div>
 
 I build thoughtful software across web, AI, real-time graphics, and cross-platform apps. I care about polished user experiences, accessibility, and performance as much as the code behind them.
-
-```text
-                         +----------------------+
-                         |   REACT + TYPESCRIPT |
-                         +----------+-----------+
-                                    |
-                    +---------------+---------------+
-                    |                               |
-            +-------v--------+              +-------v--------+
-            | ACCESSIBLE UX  |              | SEO + SPEED    |
-            +-------+--------+              +-------+--------+
-                    \                               /
-                     +---------------+-------------+
-                                     |
-                            +--------v---------+
-                            | SHIP / IMPROVE   |
-                            +------------------+
-```
 
 ## Selected work
 
