@@ -15,9 +15,11 @@
 
   <text x="158" y="57" class="mono" font-size="13.5" letter-spacing="1.2" fill="#FF6B35">apps</text>
   <text x="157" y="99" class="sans" font-size="31" font-weight="700" letter-spacing="-0.6" fill="#F4F2EC">HienXanhPOS</text>
-  <text x="158" y="130" class="sans" font-size="17" fill="#9C978E">Point-of-sale application</text>
-      <text x="158" y="152" class="sans" font-size="17" fill="#9C978E">built with C#.</text>
+  <text x="158" y="130" class="sans" font-size="17" fill="#9C978E">Coffee shop POS — web app and</text>
+      <text x="158" y="152" class="sans" font-size="17" fill="#9C978E">installable PWA on ASP.NET Core.</text>
   <rect x="158" y="162" width="37" height="25" rx="6" fill="#17171A" stroke="#2E2E34"/><text x="169" y="179" class="mono" font-size="13" fill="#C9C4BB">C#</text>
+  <rect x="203" y="162" width="75" height="25" rx="6" fill="#17171A" stroke="#2E2E34"/><text x="214" y="179" class="mono" font-size="13" fill="#C9C4BB">ASP.NET</text>
+  <rect x="286" y="162" width="45" height="25" rx="6" fill="#17171A" stroke="#2E2E34"/><text x="297" y="179" class="mono" font-size="13" fill="#C9C4BB">PWA</text>
 
   <path d="M556 58 L574 40 M562 40 H574 V52" fill="none" stroke="#FF6B35" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

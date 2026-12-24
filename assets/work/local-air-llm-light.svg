@@ -21,10 +21,11 @@
 
   <text x="158" y="57" class="mono" font-size="13.5" letter-spacing="1.2" fill="#C2410C">ai</text>
   <text x="157" y="99" class="sans" font-size="31" font-weight="700" letter-spacing="-0.6" fill="#141414">local-air-llm</text>
-  <text x="158" y="130" class="sans" font-size="17" fill="#6D675C">Local AI and LLM experiments</text>
-      <text x="158" y="152" class="sans" font-size="17" fill="#6D675C">in Python.</text>
+  <text x="158" y="130" class="sans" font-size="17" fill="#6D675C">AirLLM running locally behind an</text>
+      <text x="158" y="152" class="sans" font-size="17" fill="#6D675C">OpenAI-compatible API.</text>
   <rect x="158" y="162" width="68" height="25" rx="6" fill="#F5F2EA" stroke="#DBD4C5"/><text x="169" y="179" class="mono" font-size="13" fill="#575247">Python</text>
   <rect x="234" y="162" width="45" height="25" rx="6" fill="#F5F2EA" stroke="#DBD4C5"/><text x="245" y="179" class="mono" font-size="13" fill="#575247">LLM</text>
+  <rect x="287" y="162" width="68" height="25" rx="6" fill="#F5F2EA" stroke="#DBD4C5"/><text x="298" y="179" class="mono" font-size="13" fill="#575247">AirLLM</text>
 
   <path d="M556 58 L574 40 M562 40 H574 V52" fill="none" stroke="#C2410C" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

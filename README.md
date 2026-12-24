@@ -71,6 +71,15 @@ I build thoughtful software across web, AI, real-time graphics, and cross-platfo
   </tr>
 </table>
 
+## ~/contributions
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg">
+    <img src="assets/contributions-light.svg" alt="GitHub contribution calendar for the last 12 months" width="100%">
+  </picture>
+</div>
+
 ## ~/stack
 
 | Stack | Where it shows up |
@@ -85,10 +94,6 @@ I build thoughtful software across web, AI, real-time graphics, and cross-platfo
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=kaitran225&show_icons=true&hide_border=true&bg_color=00000000&title_color=F4F2EC&icon_color=FF6B35&text_color=9C978E&ring_color=FF6B35">
     <img src="https://github-readme-stats.vercel.app/api?username=kaitran225&show_icons=true&hide_border=true&bg_color=00000000&title_color=141414&icon_color=C2410C&text_color=6D675C&ring_color=C2410C" alt="kaitran225's GitHub stats" height="165">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=kaitran225&theme=transparent&hide_border=true&ring=FF6B35&fire=FF6B35&currStreakNum=F4F2EC&currStreakLabel=FF6B35&sideNums=F4F2EC&sideLabels=9C978E&dates=9C978E&stroke=2B2B30">
-    <img src="https://streak-stats.demolab.com?user=kaitran225&theme=transparent&hide_border=true&ring=C2410C&fire=C2410C&currStreakNum=141414&currStreakLabel=C2410C&sideNums=141414&sideLabels=6D675C&dates=6D675C&stroke=DDD6C8" alt="GitHub streak" height="165">
   </picture>
 </div>
 
