@@ -83,16 +83,12 @@ I build thoughtful software across web, AI, real-time graphics, and cross-platfo
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=kaitran225&show_icons=true&hide_border=true&bg_color=00000000&title_color=B08CFF&icon_color=6E7BFF&text_color=9AA4BE&ring_color=6E7BFF">
-    <img src="https://github-readme-stats.vercel.app/api?username=kaitran225&show_icons=true&hide_border=true&bg_color=00000000&title_color=4C59D8&icon_color=4C59D8&text_color=5E6884" alt="kaitran225's GitHub stats" height="165">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=kaitran225&show_icons=true&hide_border=true&bg_color=00000000&title_color=F4F2EC&icon_color=FF6B35&text_color=9C978E&ring_color=FF6B35">
+    <img src="https://github-readme-stats.vercel.app/api?username=kaitran225&show_icons=true&hide_border=true&bg_color=00000000&title_color=141414&icon_color=C2410C&text_color=6D675C&ring_color=C2410C" alt="kaitran225's GitHub stats" height="165">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=kaitran225&layout=compact&hide_border=true&bg_color=00000000&title_color=B08CFF&text_color=9AA4BE">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaitran225&layout=compact&hide_border=true&bg_color=00000000&title_color=4C59D8&text_color=5E6884" alt="Most used languages" height="165">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=kaitran225&theme=transparent&hide_border=true&ring=6E7BFF&fire=FFC27D&currStreakNum=F1F4FC&currStreakLabel=6C7BFF&sideNums=F1F4FC&sideLabels=8A94AE&dates=8A94AE&stroke=222D4C">
-    <img src="https://streak-stats.demolab.com?user=kaitran225&theme=transparent&hide_border=true&ring=4C59D8&fire=D97A1F&currStreakNum=0D1224&currStreakLabel=4C59D8&sideNums=0D1224&sideLabels=5E6884&dates=5E6884&stroke=D9DFEF" alt="GitHub streak" height="165">
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=kaitran225&theme=transparent&hide_border=true&ring=FF6B35&fire=FF6B35&currStreakNum=F4F2EC&currStreakLabel=FF6B35&sideNums=F4F2EC&sideLabels=9C978E&dates=9C978E&stroke=2B2B30">
+    <img src="https://streak-stats.demolab.com?user=kaitran225&theme=transparent&hide_border=true&ring=C2410C&fire=C2410C&currStreakNum=141414&currStreakLabel=C2410C&sideNums=141414&sideLabels=6D675C&dates=6D675C&stroke=DDD6C8" alt="GitHub streak" height="165">
   </picture>
 </div>
 
