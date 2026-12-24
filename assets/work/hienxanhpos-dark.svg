@@ -1,25 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 212" width="620" height="212" role="img" aria-label="HienXanhPOS">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 244" width="1200" height="244" role="img" aria-label="HienXanhPOS">
+  <defs>
+    <clipPath id="artClip"><rect x="820" y="8" width="364" height="228"/></clipPath>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.2" fill="#1B1B1F"/>
+    </pattern>
+  </defs>
+  
   <style>
     .sans { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
     .mono { font-family: "SFMono-Regular", Menlo, Consolas, "Liberation Mono", "Courier New", monospace; }
+    .spin { animation: spin 32s linear infinite; }
+    .scan { opacity: 0; animation: scan 4.8s ease-in-out infinite alternate; }
+    .caret { animation: blink 1.05s step-end infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes scan {
+      0% { transform: translateY(-86px); opacity: 0; }
+      15%, 85% { opacity: 0.85; }
+      100% { transform: translateY(86px); opacity: 0; }
+    }
+    @keyframes blink { 0%, 55% { opacity: 1; } 56%, 100% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .spin, .scan, .caret { animation: none !important; }
+    }
   </style>
-  <rect x="8" y="8" width="604" height="196" rx="16" fill="#111113" stroke="#2B2B30" stroke-width="1.5"/>
 
-  <rect x="34" y="58" width="96" height="96" rx="18" fill="#161619" stroke="#2B2B30" stroke-width="1.5"/>
-  <g transform="translate(82 106)" fill="none" stroke="#F4F2EC" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M-21 -27 H21 V27 L14 21 L7 27 L0 21 L-7 27 L-14 21 L-21 27 Z"/>
-        <line x1="-12" y1="-13" x2="12" y2="-13"/>
-        <line x1="-12" y1="-4" x2="12" y2="-4"/>
-        <line x1="-12" y1="5" x2="3" y2="5" stroke="#FF6B35" stroke-width="2.6"/>
+  <rect x="8" y="8" width="1184" height="228" rx="18" fill="#111113" stroke="#2B2B30" stroke-width="1.5"/>
+  <line x1="800" y1="8" x2="800" y2="236" stroke="#2B2B30" stroke-width="1.5"/>
+
+  <g clip-path="url(#artClip)">
+    <rect x="820" y="8" width="364" height="228" fill="#0D0D0F"/>
+    <rect x="820" y="8" width="364" height="228" fill="url(#dots)" opacity="0.85"/>
+    <g transform="translate(1002 122)">
+      <g fill="none" stroke="#F4F2EC" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M-118 -82 H-22 V82 L-38 70 L-54 82 L-70 70 L-86 82 L-102 70 L-118 82 Z"/>
+        <line x1="-104" y1="-60" x2="-36" y2="-60" stroke-opacity="0.8"/>
+        <line x1="-104" y1="-44" x2="-56" y2="-44" stroke-opacity="0.8"/>
+        <line x1="-104" y1="-26" x2="-52" y2="-26" stroke="#FF6B35" stroke-width="3"/>
+        <line x1="-104" y1="-6" x2="-46" y2="-6" stroke-opacity="0.55"/>
+        <line x1="-104" y1="10" x2="-66" y2="10" stroke-opacity="0.55"/>
+        <path d="M-104 30 V58 M-97 30 V52 M-90 30 V60 M-82 30 V50 M-74 30 V58 M-66 30 V54 M-58 30 V60 M-50 30 V48 M-42 30 V56 M-34 30 V52"/>
+        <path d="M58 -22 H114 L105 52 H67 Z"/>
+        <path d="M114 -10 C140 -12 140 30 109 28"/>
+        <line x1="48" y1="64" x2="126" y2="64"/>
+        <path d="M72 -34 C64 -46 80 -52 72 -68" stroke="#FF6B35" stroke-width="2.4"/>
+        <path d="M88 -36 C80 -48 96 -54 88 -70" stroke="#FF6B35" stroke-width="2.4"/>
+        <path d="M104 -34 C96 -46 112 -52 104 -68" stroke="#FF6B35" stroke-width="2.4"/>
+      </g>
+    </g>
   </g>
 
-  <text x="158" y="57" class="mono" font-size="13.5" letter-spacing="1.2" fill="#FF6B35">apps</text>
-  <text x="157" y="99" class="sans" font-size="31" font-weight="700" letter-spacing="-0.6" fill="#F4F2EC">HienXanhPOS</text>
-  <text x="158" y="130" class="sans" font-size="17" fill="#9C978E">Coffee shop POS — web app and</text>
-      <text x="158" y="152" class="sans" font-size="17" fill="#9C978E">installable PWA on ASP.NET Core.</text>
-  <rect x="158" y="162" width="37" height="25" rx="6" fill="#17171A" stroke="#2E2E34"/><text x="169" y="179" class="mono" font-size="13" fill="#C9C4BB">C#</text>
-  <rect x="203" y="162" width="75" height="25" rx="6" fill="#17171A" stroke="#2E2E34"/><text x="214" y="179" class="mono" font-size="13" fill="#C9C4BB">ASP.NET</text>
-  <rect x="286" y="162" width="45" height="25" rx="6" fill="#17171A" stroke="#2E2E34"/><text x="297" y="179" class="mono" font-size="13" fill="#C9C4BB">PWA</text>
+  <rect x="52" y="45" width="9" height="9" fill="#FF6B35"/>
+  <text x="70" y="56" class="mono" font-size="14" letter-spacing="0.8" fill="#FF6B35">apps</text>
+  <text x="50" y="112" class="sans" font-size="46" font-weight="800" letter-spacing="-1" fill="#F4F2EC">HienXanhPOS</text>
+  <text x="52" y="148" class="sans" font-size="19" fill="#9C978E">Coffee shop POS — web app and</text>
+  <text x="52" y="171" class="sans" font-size="19" fill="#9C978E">installable PWA on ASP.NET Core.</text>
+  <rect x="52" y="184" width="37" height="27" rx="6" fill="#17171A" stroke="#2E2E34"/><text x="63" y="202.5" class="mono" font-size="13" fill="#C9C4BB">C#</text>
+  <rect x="97" y="184" width="75" height="27" rx="6" fill="#17171A" stroke="#2E2E34"/><text x="108" y="202.5" class="mono" font-size="13" fill="#C9C4BB">ASP.NET</text>
+  <rect x="180" y="184" width="45" height="27" rx="6" fill="#17171A" stroke="#2E2E34"/><text x="191" y="202.5" class="mono" font-size="13" fill="#C9C4BB">PWA</text>
 
-  <path d="M556 58 L574 40 M562 40 H574 V52" fill="none" stroke="#FF6B35" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M1138 50 L1154 34 M1142 34 H1154 V46" fill="none" stroke="#FF6B35" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
